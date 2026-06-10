@@ -1,0 +1,19 @@
+# GeoConnect – Requisitos de Dependências
+# O projeto utiliza apenas bibliotecas da biblioteca padrão do Python (stdlib).
+# Não são necessárias instalações externas.
+#
+# Bibliotecas utilizadas (todas nativas do Python 3.8+):
+#   csv       – leitura de arquivos CSV
+#   os        – manipulação de caminhos de arquivos e limpeza de terminal
+#   sys       – encerramento controlado do programa
+#   logging   – registro de logs de execução
+#   datetime  – timestamps no histórico e nos logs
+#
+# Versão mínima recomendada: Python 3.8
+# Versão testada: Python 3.10+
+#
+# Para verificar sua versão:
+#   python --version
+#
+# Para executar:
+#   python main.py
